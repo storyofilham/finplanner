@@ -1,8 +1,16 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="robots" content="noindex,nofollow">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="NEST">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#224a42">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Financial Family Plan</title>
+<title>NEST</title>
 <style>
 :root{--bg:#fff;--card:#fff;--soft:#f6f8f9;--tx:#1f2937;--mu:#6b7280;--bd:#e5e7eb;--ac:#2f7f79;--acs:#e8f4f2;--inc:#3b9d8f;--exp:#e07a5f;--inv:#6c74c9;--amb:#d9a441;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
@@ -110,7 +118,7 @@ body[data-tab="exp"]{background:#fdeceb;--bg:#fdeceb;--soft:#fef6f5}
 <div class="hero"><div class="row between"><div><h1>💰 Financial Family Plan</h1><div class="mu">Family finances · Ayah &amp; Bunda</div></div><div class="mu"><span id="stat">Loading…</span> · <a href="#" id="so" style="color:var(--ac)">Sign out</a></div></div></div><div class="row" id="rooms" style="margin:10px 0 0"></div>
 <nav id="nav"></nav><div id="app"><div class="empty">Loading data…</div></div><div id="modal"></div>
 </div>
-<script>window.__errs=[];window.addEventListener('error',function(e){window.__errs.push(e.message||'error')});setTimeout(function(){if(window.__ok)return;var a=document.getElementById('app');a.innerHTML='<div class="card" style="padding:22px"><h2>The app could not start</h2><div class="mu">Try: refresh with Ctrl+Shift+R, turn off ad-blockers or VPN for this site, or open it in another browser.<br><br>Technical note: '+(window.__errs.join(' | ')||'the script did not load (network access to gstatic.com may be blocked).')+'</div></div>'},6000)</script>
+<script>window.addEventListener('load',function(){if('serviceWorker' in navigator&&location.protocol.indexOf('http')===0){navigator.serviceWorker.register('sw.js').catch(function(){})}});window.__errs=[];window.addEventListener('error',function(e){window.__errs.push(e.message||'error')});setTimeout(function(){if(window.__ok)return;var a=document.getElementById('app');a.innerHTML='<div class="card" style="padding:22px"><h2>The app could not start</h2><div class="mu">Try: refresh with Ctrl+Shift+R, turn off ad-blockers or VPN for this site, or open it in another browser.<br><br>Technical note: '+(window.__errs.join(' | ')||'the script did not load (network access to gstatic.com may be blocked).')+'</div></div>'},6000)</script>
 <script type="module">
 import {initializeApp} from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js';
 import {getAuth,GoogleAuthProvider,signInWithPopup,onAuthStateChanged,signOut} from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js';
